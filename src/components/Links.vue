@@ -111,7 +111,12 @@ onMounted(async () => {
     if (!response.ok) return;
     const data = await response.json();
     if (Array.isArray(data.links)) {
-      links.value = data.links.map(item => ({ ...item, name: item.title, link: item.url }));
+      links.value = data.links.map(item => {
+        const url = typeof item.url === "string"
+          ? item.url.replace("https://ta.whan.ipv64.de", "https://home.whan.kdns.fr")
+          : item.url;
+        return { ...item, url, name: item.title, link: url };
+      });
     }
   } catch (error) {
     console.warn("主页链接暂时使用本地默认数据。", error);
