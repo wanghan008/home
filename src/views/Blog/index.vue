@@ -1,6 +1,6 @@
 <template>
   <main class="blog-page">
-    <header><a href="https://home.whan.kdns.fr/">← 返回主页</a><a href="/admin">管理文章</a></header>
+    <header><a href="https://home.whan.kdns.fr/">← 返回主页</a><a href="https://home.whan.kdns.fr/admin">管理文章</a></header>
     <section class="intro"><span>PERSONAL JOURNAL</span><h1>心情日记</h1><p>记录日常，也记录一路走来的想法。</p></section>
     <p v-if="loading" class="state">正在加载日记…</p>
     <p v-else-if="error" class="state">{{ error }}</p>
