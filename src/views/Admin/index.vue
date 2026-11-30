@@ -1,6 +1,6 @@
 <template>
   <main class="admin-page">
-    <header><a href="https://ta.whan.ipv64.de/">← 返回主页</a><a href="https://ta.whan.ipv64.de/blog" target="_blank">查看博客 ↗</a></header>
+    <header><a href="https://home.whan.kdns.fr/">← 返回主页</a><a href="https://ta.whan.ipv64.de/blog" target="_blank">查看博客 ↗</a></header>
     <section class="panel">
       <template v-if="!authenticated">
         <p class="eyebrow">PRIVATE ADMIN</p><h1>管理后台</h1><p class="hint">登录后管理主页模块、网站链接和心情文章。</p>
